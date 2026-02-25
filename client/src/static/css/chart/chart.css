@@ -1,0 +1,60 @@
+.render-component, .chart, .chart-render, .chart-type, .chart-plot, .svg-container, .main-svg {
+    height: 100%;
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+}
+
+.chart {
+    display: flex;
+    position: relative;
+
+}
+
+.candlestick-plot {
+    pointer-events: auto;
+    touch-action: none;
+}
+
+.main-svg {
+    border: solid transparent;
+    border-radius: 3px;
+}
+
+.dropdowns{
+    color: black;
+    display: flex;
+    position: absolute;
+    top: 8px;
+    left: 10px;
+    gap: 6px;
+    z-index: 4;
+}
+
+.chart-render {
+    position: relative;
+    z-index: 3;
+}
+
+.window {
+    container-type: size;
+    container-name: window-card;
+}
+
+
+@container window-card 
+    (max-width: 550px) and (max-height: 340px)
+    {
+        .dropdowns {
+            display: none;
+        }
+}
+
+@container window-card 
+    (max-width: 365px) and (max-height: 700px)
+    {
+        .dropdowns {
+            display: none;
+        }
+    }
+

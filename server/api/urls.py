@@ -1,0 +1,91 @@
+from django.urls import path
+from api.views import (
+    get_stocks_list,
+    get_data_list,
+    symbol_search_View,
+    chartDataView,
+    get_mfs_performance,
+    get_mfs_risk,
+    get_mfs_ratings,
+    get_mfs_composition,
+    get_mfs_purchase_info,
+    get_mfs_sustainability,
+    get_mfs_all_data,
+    get_etfs_performance,
+    get_etfs_risk,
+    get_etfs_composition,
+    get_etfs_all_data,
+    get_dividends,
+    get_earnings,
+    get_ipo_calendar,
+    get_statistics,
+    get_income_statement,
+    get_income_statement_consolidated,
+    get_balance_sheet,
+    get_balance_sheet_consolidated,
+    get_cash_flow,
+    get_cash_flow_consolidated,
+    get_earnings_estimate,
+    get_revenue_estimate,
+    get_eps_trend,
+    get_eps_revisions,
+    get_growth_estimates,
+    get_recommendations,
+    get_price_target,
+    get_analyst_ratings_light,
+    get_analyst_ratings_us,
+    get_edgar_fillings_archive,
+    get_insider_transactions,
+    get_institutional_holders,
+    get_fund_holders)
+
+urlpatterns = [
+    path('search/', symbol_search_View, name='symmbol-search' ),
+    path('chart-data/', chartDataView, name='chartdata'),
+    
+    #lists
+    path('get_stocks_list', get_stocks_list, name='download_list'),
+    path('get_data_list', get_data_list, name='data_list'),
+
+    #mutual funds
+    path('get_mfs_performance', get_mfs_performance, name='mfs_performance'),
+    path('get_mfs_risk', get_mfs_risk, name='mfs_risk'),
+    path('get_mfs_ratings', get_mfs_ratings, name='mfs_ratings'),
+    path('get_mfs_composition', get_mfs_composition, name='mfs_composition'),
+    path('get_mfs_purchase_info', get_mfs_purchase_info, name='mfs_purchase_info'),
+    path('get_mfs_sustainability', get_mfs_sustainability, name='mfs_sustainability'),
+    path('get_mfs_all_data', get_mfs_all_data, name='mfs_all_data'),
+
+    #etfs
+    path('get_etfs_performance', get_etfs_performance, name='etfs_performance'),
+    path('get_etfs_risk', get_etfs_risk, name='etfs_risk'),
+    path('get_etfs_composition', get_etfs_composition, name='etfs_composition'),
+    path('get_etfs_all_data', get_etfs_all_data, name='etfs_all_data'),
+
+    #fundamentals
+    path('get_dividends', get_dividends, name='dividends'),
+    path('get_earnings', get_earnings, name='earninngs'),
+    path('get_ipo_calendar', get_ipo_calendar, name='ipo_calendar'),
+    path('get_statistics', get_statistics, name='statistics'),
+    path('get_income_statement', get_income_statement, name='income_statement'),
+    path('get_income_statement_consolidated', get_income_statement_consolidated, name='income_statement_consolidated'),
+    path('get_balance_sheet', get_balance_sheet, name='balance_sheet'),
+    path('get_balance_sheet_consolidated', get_balance_sheet_consolidated, name='balance_sheet_consolidated'),
+    path('get_cash_flow', get_cash_flow, name='cash_flow'),
+    path('get_cash_flow_consolidated', get_cash_flow_consolidated, name='cash_flow_consolidated'),
+    path('get_earnings_estimate', get_earnings_estimate, name='earnings_estimate'),
+    path('get_revenue_estimate', get_revenue_estimate, name='revenue_estimate'),
+    path('get_eps_trend', get_eps_trend, name='eps_trend'),
+    path('get_eps_revisions', get_eps_revisions, name='eps_revisions'),
+    path('get_growth_estimates', get_growth_estimates, name='growth_estimates'),
+    path('get_recommendations', get_recommendations, name='recommendations'),
+    path('get_price_target', get_price_target, name='price_target'),
+    path('get_analyst_ratings_light', get_analyst_ratings_light, name='analyst_ratings_light'),
+    path('get_analyst_ratings_us', get_analyst_ratings_us, name='analyst_ratings_us'),
+
+    #regulatory
+    path('get_edgar_fillings_archive', get_edgar_fillings_archive, name='edgar_fillings_archive'),
+    path('get_insider_transactions', get_insider_transactions, name='insider_transactions'),
+    path('get_institutional_holders', get_institutional_holders, name='institutional_holders'),
+    path('get_fund_holders', get_fund_holders, name='fund_holders')
+    ]

@@ -1,0 +1,14 @@
+asgiref
+Django
+django-cors-headers
+djangorestframework
+djangorestframework-simplejwt
+psycopg2-binary
+PyJWT
+python-decouple
+pytz
+sqlparse
+pydantic
+celery
+django-celery-results
+django-celery-beat

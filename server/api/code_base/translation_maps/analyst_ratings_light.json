@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "symbol": "AAPL",
+    "name": "Apple Inc",
+    "currency": "USD",
+    "exchange_timezone": "America/New_York",
+    "exchange": "NASDAQ",
+    "mic_code": "XNGS",
+    "type": "Common Stock"
+  },
+  "ratings": [
+    {
+      "date": "2022-08-19",
+      "firm": "Keybanc",
+      "rating_change": "Maintains",
+      "rating_current": "Overweight",
+      "rating_prior": "Overweight"
+    },
+    {
+      "date": "2022-08-17",
+      "firm": "Credit Suisse",
+      "rating_change": "Upgrade",
+      "rating_current": "Outperform",
+      "rating_prior": "Neutral"
+    },
+    {
+      "date": "2022-08-17",
+      "firm": "Wedbush",
+      "rating_change": "Maintains",
+      "rating_current": "Outperform",
+      "rating_prior": "Outperform"
+    }
+  ],
+  "status": "ok"
+}

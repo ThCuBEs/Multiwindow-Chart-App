@@ -1,0 +1,59 @@
+.navbar input#menu {
+    display: none;
+}
+
+.navbar #burgermenu {
+    position: absolute;
+    left: 5px;
+    top: 10px;
+    cursor: pointer;
+    z-index: 5
+}
+
+.navbar .menu-collapse ul{
+    list-style-type: none;
+}
+
+.navbar .menu-content {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(30, 30, 30);
+    top: -100%; left: 0; right: 0; bottom: 0;
+    overflow: hidden;
+    transform: scale(0);
+}
+
+.navbar .menu-wrapper {
+    position: relative;
+    overflow: hidden;
+    overflow-y: auto;
+    height: 100%;
+}
+
+.navbar .menu-wrapper ul {
+    margin-top: 60px;
+    border-top: solid;
+    border-bottom: solid;
+    border-color: lightgray;
+    padding: 0;
+}
+
+.navbar .menu-item {
+    width: 100%;
+    margin: 5px 0 5px 0;
+    padding-left: 10px;
+
+    font-size: 2rem;
+    background-color: rgb(76, 76, 76);
+    
+}
+
+/* animation*/
+.navbar input:checked ~ .menu-content {
+    top: 0;
+    transform: scale(1);
+}
+
+
+

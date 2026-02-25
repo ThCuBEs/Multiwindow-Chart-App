@@ -1,0 +1,72 @@
+.login {
+   background-color: black;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   margin: 20px auto 20px auto; 
+}
+
+.login .title {
+    margin-top: 30px;
+    color: white;
+}
+
+
+.login .form{
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto 0 auto;
+    align-self: center;
+    
+}
+
+.login .form-txt{
+    padding: 0;
+    margin: 10px 0 1px 0;
+    color: white;
+}
+
+.login .form-item{
+    border: solid;
+    border-color: none;
+    border-radius: 5px;
+    width: 300px;
+    height: 40px;
+}
+
+.login .input{
+    padding-left: 5px;
+}
+
+.login .input:focus {
+    border-color: dodgerblue;
+    outline: none;
+}
+
+.login .nav-link{
+    color: rgb(70, 163, 255);
+}
+
+.login .nav-link:hover{
+    color:dodgerblue;
+}
+
+.login .button {
+    color: rgb(45, 45, 45);
+    background-color: rgb(150, 150, 150);
+    margin: 25px 0 50px 0;
+    padding: 5px;
+    
+}
+
+.login .button:hover {
+    border-color: dodgerblue;
+}
+
+.login .signup {
+    display: inline-block;
+}
+
+.login .form-txt.signup {
+    padding-right: 8px;
+}
